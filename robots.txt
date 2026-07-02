@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://columbia-south-carolina.mobiledevelopers.app/sitemap.xml
